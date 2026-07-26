@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,quantity,order_date,product_name,category,price,total_amount
+O101,C101,P101,1,2026-07-20,Laptop,Electronics,55000,55000
+O102,C102,P102,2,2026-07-20,Mouse,Electronics,700,1400
+O103,C103,P103,1,2026-07-21,Keyboard,Electronics,1500,1500
+O104,C104,P104,3,2026-07-21,Headphones,Electronics,2500,7500
+O105,C105,P105,1,2026-07-22,Smartphone,Electronics,30000,30000
+O106,C106,P106,2,2026-07-22,Monitor,Electronics,12000,24000
+O107,C107,P107,1,2026-07-23,Printer,Electronics,8000,8000
+O108,C108,P108,4,2026-07-23,Webcam,Electronics,2200,8800
+O109,C109,P109,5,2026-07-24,USB Drive,Electronics,900,4500
+O110,C110,P110,2,2026-07-24,Power Bank,Electronics,1800,3600

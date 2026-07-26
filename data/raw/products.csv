@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+P101,Laptop,Electronics,55000
+P102,Mouse,Electronics,700
+P103,Keyboard,Electronics,1500
+P104,Headphones,Electronics,2500
+P105,Smartphone,Electronics,30000
+P106,Monitor,Electronics,12000
+P107,Printer,Electronics,8000
+P108,Webcam,Electronics,2200
+P109,USB Drive,Electronics,900
+P110,Power Bank,Electronics,1800
